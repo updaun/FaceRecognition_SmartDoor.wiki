@@ -9,7 +9,7 @@
 
 pip install opencv-python==4.1.0.25   
 
-pip install request   
+pip install requests   
 
 pip install opencv-contrib-python   
 
