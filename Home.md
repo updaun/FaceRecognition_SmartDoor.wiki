@@ -16,4 +16,6 @@ pip install opencv-contrib-python
 
 pip install cmake   
 
+﻿pip install imutils   
+
 pip install pillow   
